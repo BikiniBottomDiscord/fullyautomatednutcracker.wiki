@@ -4,8 +4,3 @@ Fully Automated Nutcracker is the official community bot project of the Bikini B
 
 [Join the discussion on Discord!](https://discord.gg/JYaWqfm)
 
-
-### Pages:
-- learning python
-- learning discord.py
-- how to contribute
