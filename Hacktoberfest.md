@@ -1,6 +1,3 @@
-# Hacktoberfest!
-
-
 ## What?
 
 [Hacktoberfest](https://hacktoberfest.com) is a month-long celebration of open source!
