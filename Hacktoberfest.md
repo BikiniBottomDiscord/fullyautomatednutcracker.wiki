@@ -19,4 +19,4 @@ Bikini Bottom's mods and developer community would like to use Hacktoberfest as 
 
 ## How to Contribute
 
-**[GUIDE COMING SOON]**
+Check out our [contributing guide](https://github.com/BikiniBottomDiscord/fullyautomatednutcracker/wiki/Contributing)!
